@@ -22,37 +22,40 @@
     <p class="meta">Última actualización: 9 de diciembre de 2026</p>
 
     <h2>1. Responsable y contacto</h2>
-    <p>El operador del proyecto RedesAI es justombasima. Para consultas o solicitudes relacionadas con privacidad, escribe a <a href="mailto:justombasima@gamail.com">justombasima@gamail.com</a>.</p>
+    <p>El operador del proyecto RedesAI es justombasima. Para consultas o solicitudes relacionadas con privacidad, escribe a <a href="mailto:justombasima@gmail.com">justombasima@gmail.com</a>.</p>
 
     <h2>2. Cómo funciona RedesAI</h2>
-    <p>RedesAI es una herramienta que se ejecuta en el equipo del usuario; no usa un servidor central de RedesAI para recibir o almacenar sus guiones, videos, credenciales o datos de cuenta. La generación de guiones se realiza con el modelo local configurado en Ollama.</p>
-    <p>La herramienta puede conservar borradores y videos en el almacenamiento local del proyecto. Las credenciales OAuth y los tokens se guardan en el Administrador de credenciales de Windows. El usuario controla el equipo, los archivos y las cuentas conectadas.</p>
+    <p>RedesAI es una herramienta que se ejecuta en el equipo del usuario; no usa un servidor central de RedesAI para recibir o almacenar sus guiones, videos, credenciales o datos de cuenta. La generación de guiones se realiza con el modelo local configurado en Ollama. Una tarea programada de Windows puede generar un guion y un video aproximadamente cada cinco horas cuando el equipo, Internet y las autorizaciones están disponibles.</p>
+    <p>En cada ciclo automatizado, RedesAI puede enviar el video al Inbox de TikTok como borrador y publicar el mismo video públicamente en YouTube sin una confirmación individual previa. También envía avisos por Gmail sobre ciclos completados o situaciones que requieren atención. TikTok no se publica automáticamente: el titular revisa el borrador y completa cualquier publicación en TikTok.</p>
+    <p>Los archivos de trabajo se conservan en el almacenamiento local del proyecto. Las credenciales OAuth y los tokens se guardan en el Administrador de credenciales de Windows. El usuario controla el equipo, los archivos y las cuentas conectadas.</p>
 
     <h2>3. Datos tratados</h2>
     <ul>
       <li>Credenciales de cliente y tokens OAuth necesarios para autenticar las integraciones; el estado local de TikTok también contiene el identificador de cuenta, los permisos concedidos y los vencimientos de los tokens.</li>
       <li>Guiones, títulos, descripciones y archivos de video que el usuario genera, revisa o selecciona.</li>
       <li>Datos técnicos y respuestas que las plataformas devuelven al utilizar sus API.</li>
+      <li>Los avisos enviados mediante Gmail pueden incluir enlaces a TikTok y YouTube, identificadores de publicación, rutas locales de archivos y detalles de errores. Gmail también trata y almacena esos mensajes según la configuración y las políticas de Google.</li>
       <li>Si el usuario escribe al correo de contacto, se tratarán la dirección de correo y el contenido del mensaje para responder.</li>
     </ul>
 
     <h2>4. Envíos a terceros</h2>
     <p>RedesAI solo realiza las transferencias de plataforma cuando el usuario utiliza la integración correspondiente:</p>
     <ul>
-      <li><strong>TikTok:</strong> los datos de autorización se envían a los endpoints oficiales de TikTok. Tras confirmar <code>SUBIR BORRADOR</code>, el video elegido se transfiere al Inbox de TikTok mediante el permiso <code>video.upload</code>. El titular debe revisar y terminar la publicación en TikTok.</li>
-      <li><strong>YouTube:</strong> si se utiliza esa integración, las credenciales OAuth y el video, junto con su título y descripción, se envían a Google/YouTube. La publicación pública requiere la confirmación manual <code>PUBLICAR</code>.</li>
+      <li><strong>TikTok:</strong> los datos de autorización se envían a los endpoints oficiales de TikTok. En el flujo programado, el video generado se transfiere al Inbox de TikTok mediante el permiso <code>video.upload</code> como borrador; el titular debe revisarlo y completar cualquier publicación en TikTok. RedesAI no usa Direct Post.</li>
+      <li><strong>YouTube:</strong> las credenciales OAuth y el video, junto con su título, descripción y datos de divulgación de contenido sintético, se envían a Google/YouTube. El flujo programado puede publicar el video con visibilidad pública aproximadamente cada cinco horas sin confirmación manual individual. El publicador manual separado sí requiere la confirmación interactiva <code>PUBLICAR</code>.</li>
       <li><strong>Facebook e Instagram:</strong> si se utilizan esas integraciones, los tokens autorizados y el contenido seleccionado se envían a Meta. La publicación requiere la confirmación manual <code>PUBLICAR</code>.</li>
+      <li><strong>Gmail:</strong> la integración utiliza la API de Gmail para enviar avisos al correo configurado por el usuario sobre los ciclos y los errores que requieren atención.</li>
       <li><strong>Ollama:</strong> los prompts de generación se envían al servicio local configurado en el mismo equipo.</li>
     </ul>
     <p>Los proveedores externos procesan los datos conforme a sus propias políticas y condiciones. El operador de RedesAI no controla sus prácticas ni sus periodos de conservación.</p>
 
     <h2>5. Finalidad, conservación y control</h2>
-    <p>Los datos se utilizan para ejecutar las funciones solicitadas: autenticar la cuenta, preparar contenido y transferirlo a la plataforma seleccionada. No se venden datos ni se incorpora analítica o publicidad de terceros en estas páginas legales.</p>
-    <p>Los borradores y videos permanecen en el equipo hasta que el usuario los elimine. Los tokens pueden permanecer en el Administrador de credenciales de Windows hasta que el usuario los quite desde esa herramienta o revoque el acceso en la plataforma. Los tokens de TikTok caducan y los refresh tokens rotan según las reglas de TikTok.</p>
+    <p>Los datos se utilizan para ejecutar las funciones solicitadas: autenticar las cuentas, generar contenido, transferirlo a las plataformas seleccionadas y enviar avisos de estado. No se venden datos ni se incorpora analítica o publicidad de terceros en estas páginas legales.</p>
+    <p>Los guiones, videos, registros y demás archivos locales permanecen en el equipo hasta que el usuario los elimine. Los tokens pueden permanecer en el Administrador de credenciales de Windows hasta que el usuario los quite desde esa herramienta o revoque el acceso en la plataforma. Los tokens pueden caducar o rotar según las reglas del proveedor. Los avisos permanecen en Gmail según la configuración de esa cuenta; las plataformas controlan la conservación de los datos que reciben.</p>
 
     <h2>6. Seguridad y solicitudes</h2>
     <p>Guardar secretos en el Administrador de credenciales de Windows reduce su exposición frente a guardarlos en archivos del proyecto, pero no protege un equipo comprometido ni sustituye las medidas de seguridad de la cuenta. No compartas tokens, contraseñas ni archivos OAuth.</p>
-    <p>Para consultar, corregir o solicitar la eliminación de información que el operador pudiera conservar por una comunicación directa, contacta a <a href="mailto:justombasima@gamail.com">justombasima@gamail.com</a>. Para los datos que una plataforma guarda en sus propios sistemas, utiliza los controles de privacidad de esa plataforma.</p>
+    <p>Para consultar, corregir o solicitar la eliminación de información que el operador pudiera conservar por una comunicación directa, contacta a <a href="mailto:justombasima@gmail.com">justombasima@gmail.com</a>. Para los datos que una plataforma guarda en sus propios sistemas, utiliza los controles de privacidad de esa plataforma.</p>
 
     <h2>7. Alojamiento de esta página</h2>
     <p>Estas páginas se publicarán mediante GitHub Pages. GitHub puede procesar datos técnicos de las solicitudes para prestar el alojamiento conforme a su <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement">política de privacidad</a>. Estas páginas no incorporan cookies propias, píxeles de seguimiento ni herramientas de analítica.</p>
