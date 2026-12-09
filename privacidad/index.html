@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de privacidad de RedesAI.">
+  <title>Política de privacidad — RedesAI</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172033; background: #f5f7fb; }
+    body { max-width: 860px; margin: 0 auto; padding: 2.5rem 1.25rem; line-height: 1.7; }
+    main { padding: 2rem; background: #fff; border: 1px solid #e1e6ef; border-radius: 1rem; }
+    h1, h2 { line-height: 1.25; }
+    a { color: #174ea6; }
+    .meta { color: #526078; }
+    li { margin: .5rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="../">RedesAI</a></p>
+    <h1>Política de privacidad</h1>
+    <p class="meta">Última actualización: 9 de diciembre de 2026</p>
+
+    <h2>1. Responsable y contacto</h2>
+    <p>El operador del proyecto RedesAI es justombasima. Para consultas o solicitudes relacionadas con privacidad, escribe a <a href="mailto:justombasima@gamail.com">justombasima@gamail.com</a>.</p>
+
+    <h2>2. Cómo funciona RedesAI</h2>
+    <p>RedesAI es una herramienta que se ejecuta en el equipo del usuario; no usa un servidor central de RedesAI para recibir o almacenar sus guiones, videos, credenciales o datos de cuenta. La generación de guiones se realiza con el modelo local configurado en Ollama.</p>
+    <p>La herramienta puede conservar borradores y videos en el almacenamiento local del proyecto. Las credenciales OAuth y los tokens se guardan en el Administrador de credenciales de Windows. El usuario controla el equipo, los archivos y las cuentas conectadas.</p>
+
+    <h2>3. Datos tratados</h2>
+    <ul>
+      <li>Credenciales de cliente y tokens OAuth necesarios para autenticar las integraciones; el estado local de TikTok también contiene el identificador de cuenta, los permisos concedidos y los vencimientos de los tokens.</li>
+      <li>Guiones, títulos, descripciones y archivos de video que el usuario genera, revisa o selecciona.</li>
+      <li>Datos técnicos y respuestas que las plataformas devuelven al utilizar sus API.</li>
+      <li>Si el usuario escribe al correo de contacto, se tratarán la dirección de correo y el contenido del mensaje para responder.</li>
+    </ul>
+
+    <h2>4. Envíos a terceros</h2>
+    <p>RedesAI solo realiza las transferencias de plataforma cuando el usuario utiliza la integración correspondiente:</p>
+    <ul>
+      <li><strong>TikTok:</strong> los datos de autorización se envían a los endpoints oficiales de TikTok. Tras confirmar <code>SUBIR BORRADOR</code>, el video elegido se transfiere al Inbox de TikTok mediante el permiso <code>video.upload</code>. El titular debe revisar y terminar la publicación en TikTok.</li>
+      <li><strong>YouTube:</strong> si se utiliza esa integración, las credenciales OAuth y el video, junto con su título y descripción, se envían a Google/YouTube. La publicación pública requiere la confirmación manual <code>PUBLICAR</code>.</li>
+      <li><strong>Facebook e Instagram:</strong> si se utilizan esas integraciones, los tokens autorizados y el contenido seleccionado se envían a Meta. La publicación requiere la confirmación manual <code>PUBLICAR</code>.</li>
+      <li><strong>Ollama:</strong> los prompts de generación se envían al servicio local configurado en el mismo equipo.</li>
+    </ul>
+    <p>Los proveedores externos procesan los datos conforme a sus propias políticas y condiciones. El operador de RedesAI no controla sus prácticas ni sus periodos de conservación.</p>
+
+    <h2>5. Finalidad, conservación y control</h2>
+    <p>Los datos se utilizan para ejecutar las funciones solicitadas: autenticar la cuenta, preparar contenido y transferirlo a la plataforma seleccionada. No se venden datos ni se incorpora analítica o publicidad de terceros en estas páginas legales.</p>
+    <p>Los borradores y videos permanecen en el equipo hasta que el usuario los elimine. Los tokens pueden permanecer en el Administrador de credenciales de Windows hasta que el usuario los quite desde esa herramienta o revoque el acceso en la plataforma. Los tokens de TikTok caducan y los refresh tokens rotan según las reglas de TikTok.</p>
+
+    <h2>6. Seguridad y solicitudes</h2>
+    <p>Guardar secretos en el Administrador de credenciales de Windows reduce su exposición frente a guardarlos en archivos del proyecto, pero no protege un equipo comprometido ni sustituye las medidas de seguridad de la cuenta. No compartas tokens, contraseñas ni archivos OAuth.</p>
+    <p>Para consultar, corregir o solicitar la eliminación de información que el operador pudiera conservar por una comunicación directa, contacta a <a href="mailto:justombasima@gamail.com">justombasima@gamail.com</a>. Para los datos que una plataforma guarda en sus propios sistemas, utiliza los controles de privacidad de esa plataforma.</p>
+
+    <h2>7. Alojamiento de esta página</h2>
+    <p>Estas páginas se publicarán mediante GitHub Pages. GitHub puede procesar datos técnicos de las solicitudes para prestar el alojamiento conforme a su <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement">política de privacidad</a>. Estas páginas no incorporan cookies propias, píxeles de seguimiento ni herramientas de analítica.</p>
+
+    <h2>8. Cambios</h2>
+    <p>Esta política puede actualizarse cuando cambien las funciones o las integraciones. La versión vigente y su fecha de actualización estarán disponibles en esta página.</p>
+  </main>
+</body>
+</html>
